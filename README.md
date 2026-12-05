@@ -1,4 +1,17 @@
-# Multidimensional Markov Martingale Realization and Minimal Regularization
+# Markov martingales with prescribed marginals
+
+A time-indexed family of distributions can become more dispersed in convex order. Can a Markov martingale have those distributions as its marginals? If not, can a small amount of noise make that possible?
+
+The clearest example is Gaussian: when we require a specified diffusion floor, we ask for the least added terminal variance. The report derives the minimizing covariance and constructs a realizing process. An example also separates minimizing the trace from finding a least covariance in the matrix order; the latter need not exist.
+
+**Start here:** [Gaussian result and reproduction](round-01-gaussian/README.md) · [Theorem status](THEOREM_REGISTRY.md) · [Proof dependency audit](round-04-critical-scale/PROOF_DEPENDENCY_AUDIT.md).
+
+**Verification boundary:** Lean checks the matrix and integral optimization core, not the full stochastic-process construction. The later obstruction and entrance results are research drafts. This is not a solution of the general multidimensional Kellerer problem.
+
+[Selected research portfolio](RESEARCH.md)
+
+<details>
+<summary>Detailed research notes and verification history</summary>
 
 Research archive · initial snapshot: 2026-11-27 (UTC+8)
 
@@ -81,3 +94,5 @@ From the repository root, verify the delivered file checksums using `sha256sum -
 ## Reference and citation
 
 The key prior work is Pammer, Robinson and Schachermayer, *A Regularized Kellerer Theorem in Arbitrary Dimension*, [arXiv:2210.13847](https://arxiv.org/abs/2210.13847). The individual reports identify additional mathematical dependencies. Cite the specific manuscript and immutable Git commit when referring to this archive. No new blanket reuse license is assigned by this packaging step; existing third-party rights and attributions remain applicable.
+
+</details>
