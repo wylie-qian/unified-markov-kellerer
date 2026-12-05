@@ -8,4 +8,4 @@ These projects use computation to find patterns and Lean to verify specific math
 | Markov martingales | [Gaussian result](round-01-gaussian/README.md) and [theorem ledger](THEOREM_REGISTRY.md) | Lean checks the matrix and integral optimization, not the full stochastic-process result. |
 | Adam on separable data | [Experiment and settings](https://github.com/wylie-qian/adam-implicit-bias-reproduction) | Partial reproduction with a quantitative robustness check; not a contradiction of the original theorem. |
 
-The linear-programming, Adam crossover and online-PCA notes are not yet public. The online-PCA proof [merged upstream](https://github.com/lefttosolve2/open-math-agents/pull/173689) under another contributor's account.
+The [Adam crossover notes](https://github.com/wylie-qian/adam-crossover-lean) are an exploratory model, not a verified proof. The linear-programming and online-PCA notes are not yet public. The online-PCA proof [merged upstream](https://github.com/lefttosolve2/open-math-agents/pull/173689) under another contributor's account.
